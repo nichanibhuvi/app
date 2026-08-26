@@ -1,2 +1,3 @@
-urllib
-requests 
+streamlit
+requests
+Pillow
